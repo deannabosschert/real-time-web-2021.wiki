@@ -71,6 +71,59 @@ function checkUserMatches(data, chosenPhotos) {
 ```
 
 ## Client-side
-### Unsplash API
+
+### Start game-  fotoduo's maken
+De te kiezen foto's worden uit het room-object gehaald en om-en-om in duo's gezet.
+Ik vind dit wel een lelijke notatie, wellicht kan ik hiervoor beter eroverheen mappen en een aparte functie shufflePhotos aanmaken.
+
+```js
+function startGame(data) {
+  const photos = data.room.roomPhotos
+
+  photoduo1 = [photos[0], photos[6]] 
+  photoduo2 = [photos[1], photos[7]] 
+  photoduo3 = [photos[4], photos[2]] 
+  photoduo4 = [photos[5], photos[3]] 
+
+  renderFormPhotos(photoduo1, 1)
+  renderFormPhotos(photoduo2, 2)
+  renderFormPhotos(photoduo3, 3)
+  renderFormPhotos(photoduo4, 4)
+  toggleNone(".photographForm")
+  scrollView(".photographForm")
+
+  handleForm(data)
+}
+```
+
+
+### Form samenstellen
+Per foto wordt er een passende label+input aangemaakt op basis van de gegeven data, en gerenderd naar de user.
+
+Wederom een imo lelijke notatie.
+
+```js
+function renderFormPhotos(data, question) {
+  const questionPhotos = document.querySelector(`.q${question}-photos`)
+
+  let div1 = document.createElement("div")
+  let div2 = document.createElement("div")
+  let photoA = `
+    <label for="photo${question}a"><span>Photo ${question}- option A</span>
+      <input type="radio" name="photo${question}" value="${data[0].id}" id="photo${question}a checked">
+      <img src="${data[0].url}" alt="${data[0].alt_description}"</label>`
+
+  let photoB = `<label for="photo${question}b"><span>Photo ${question}- option B</span>
+      <input type="radio" name="photo${question}" value="${data[1].id}" id="photo${question}b">
+      <img src="${data[1].url}" alt="${data[1].alt_description}"
+    </label>`
+
+  div1.innerHTML = photoA
+  div2.innerHTML = photoB
+
+  questionPhotos.appendChild(div1)
+  questionPhotos.appendChild(div2)
+}
+```
 
 
