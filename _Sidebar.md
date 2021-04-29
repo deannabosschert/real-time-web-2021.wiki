@@ -16,4 +16,4 @@
 * [Techstack](https://github.com/deannabosschert/real-time-web-2021/wiki/Techstack)
 
 ## 📈 Evaluatie
-* [Rubric RTW](https://github.com/deannabosschert/real-time-web-2021/wiki/Rubric-RTW)
+* [Rubric RTW](https://github.com/deannabosschert/real-time-web-2021/wiki/Evaluatie)
