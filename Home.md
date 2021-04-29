@@ -12,6 +12,7 @@ In deze wiki heb ik mijn werkwijze uitgeschreven en uitgelegd.
 * [Data-cleaning](https://github.com/deannabosschert/real-time-web-2021/wiki/Data-cleaning)
 
 ### 💠 TL;DR patterns
+* [Functional Programming](https://github.com/deannabosschert/real-time-web-2021/wiki/Functional-programming)
 * [Functional Patterns](https://github.com/deannabosschert/real-time-web-2021/wiki/Functional-patterns)
 
 ## &#9881;&#128221; Documentatie
