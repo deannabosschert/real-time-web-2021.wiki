@@ -3,8 +3,9 @@
 Ondanks dat het een kleiner project is dacht ik dat het toch wel handig is om m'n to-do's overzichtelijk en up-to-date online te hebben.
 Ik heb een [project board](https://github.com/deannabosschert/real-time-web-2021/projects) aangemaakt binnen deze repo zodat ik een beetje in de gaten kon houden waar ik sta en dat ik geen dingen vergeet zonder 't te documenteren. Eerst deed ik het in Trello maar ik vind die van Github toch best prima werken.
 
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/project_board.png" alt="screenshot of my project board" width=550>
 
-![screenshot of my project board](https://github.com/deannabosschert/real-time-web-2021/blob/trunk/assets/img/documentation/github/project_board.png)
+
 
 
 # Issues
@@ -13,22 +14,24 @@ Als er iets gefixt moet worden (feature, bugfix, refactoring, docs etc) open ik 
 Ik heb ook een aantal [templates](https://github.com/deannabosschert/real-time-web-2021/issues/new/choose) gemaakt voor de issues die anderen bij mij inschieten tijdens de Peer Reviews. Die templates gebruik ik dan zelf ook wanneer ik een ander moet reviewen.
 Voor m'n to-do's gebruik ik eigenlijk geen template aangezien ik ze zo kort mogelijk wil houden; de titel zou voldoende moeten zijn.
 
-![screenshot of my issue templates](https://github.com/deannabosschert/real-time-web-2021/blob/trunk/assets/img/documentation/github/issue_templates.png)
 
-![screenshot of my issues](https://github.com/deannabosschert/real-time-web-2021/blob/trunk/assets/img/documentation/github/issues.png)
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/issue_templates.png" alt="screenshot of my issue templates" width=550>
 
+<img src="" alt="" width=550>
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/issues.png" alt="screenshot of my issues" width=550>
 
 
 ### Labels
 Ik heb labels gebruikt om overzicht te creëren betreft wat voor soorten taken ik heb; zo kan ik ook m'n planning hierop aan laten sluiten.     
 Ik doe bijvoorbeeld het liefst documentatietaken achter elkaar, of codeertaken achter elkaar. Ik heb nogal wat moeite om van focus te switchen dus dit helpt wel met prioriteren.
 
-![screenshot of my assigned labels](https://github.com/deannabosschert/real-time-web-2021/blob/trunk/assets/img/documentation/github/issue_labels.png)
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/issue_labels.png" alt="screenshot of my assigned issue labels" width=550>
 
 ### Milestones
 Voor de meeste projecten bestaat de assignment uit 2 delen; dit is dan ook opgenomen middels milestones
 
-![screenshot of my assigned milestones](https://github.com/deannabosschert/real-time-web-2021/blob/trunk/assets/img/documentation/github/milestones.png)
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/milestones.png" alt="screenshot of my assigned milestones" width=550>
+
 
 # Branches
 Voor het adden van features maak ik een aparte branch aan met `feat/` , en als ik specifiek voor refactoren ga maak ik een branch aan met `refactor/`. Readme-updates of het uploaden van images voor de wiki/readme doe ik ook gewoon op de main branch.     
@@ -36,13 +39,14 @@ Daarover gesproken; ik heb m'n main branch _trunk_ genoemd nadat ik aangekaart z
 
 Ik werk overigens in branches omdat het je forceert te focussen op het ene ding waar je mee bezig bent (waar ik moeite mee heb lol, het scheelt je merge conflics en het is handig om vast aan gewend te raken voor teamprojecten of werk. Het is ook fijn als je een feature gewoon af kan sluiten zo.
 
-![screenshot of my branches](https://github.com/deannabosschert/real-time-web-2021/blob/trunk/assets/img/documentation/github/branches.png)
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/branches.png" alt="screenshot of my branches" width=550>
+
 
 
 # Pull Requests
 De branches merge ik met m'n main branch middels een pull request; normaal gesproken zou Netlify dan ook gelijk moeten checken of ik dan niet iets breek maar ik maak bij dit project gebruik van Heroku vanwege serverhosting.
 
-![screenshot of my closed pull requests](https://github.com/deannabosschert/real-time-web-2021/blob/trunk/assets/img/documentation/github/pull_requests.png)
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/pull_requests.png" alt="screenshot of my closed pull requests" width=550>
 
 
 # Commits
@@ -50,7 +54,8 @@ Commits probeer ik te doen volgens [deze guidelines](https://gist.github.com/bri
 Mostly betekent dat dat ik alles in tegenwoordige tijd doe, en ervoor zet waar het over gaat (`feat:`, `refactor:`, `fix:` etc.).    
 'Commit early, commit often.' --> ik probeer zo veel mogelijk single-purpose commits te doen, en zo veel mogelijk. Is ook leuk voor je graph. Is minder leuk als je commits van je backupaccount niet meegeteld worden in je graph.
 
-![screenshot of my latest commits](https://github.com/deannabosschert/real-time-web-2021/blob/trunk/assets/img/documentation/github/commits.png)
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/commits.png" alt="screenshot of my commit messages" width=550>
+
 
 
 # Code conventions
