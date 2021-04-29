@@ -70,4 +70,7 @@ function checkUserMatches(data, chosenPhotos) {
 }
 ```
 
+## Client-side
+### Unsplash API
+
 
