@@ -42,9 +42,9 @@ Ik vind iets van de W.
 
 
 ## Stats
-<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/commit_frequency.png" alt="screenshot of my commit frequency" width=550>
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/commit_frequency.png" alt="screenshot of my commit frequency" width=650>
 
-<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/commit_stats.png" alt="screenshot of my commit stats" width=550>
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/commit_stats.png" alt="screenshot of my commit stats" width=650>
 
 
 
