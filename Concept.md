@@ -59,6 +59,9 @@ Ik wilde gaan voor gebruik van https://quizapi.io/ als Trivia-API, laat mensen i
 
 Moest wel nog checken of/hoe de real-time functionaliteit voldoende aan de orde komt dan.
 
+- Volgens de Dropbox Paper API kunnen maximaal 500 users connecten in dev, daarna moet je voor een Production-pack gaan
+
+
 #### DLC
 <img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/data-life-cycles/Data%20Flow%20Diagram%20-%20concept%202_%20trivia.jpg" alt="data life cycle sketch" style="display: inline-block;"  width="546.5" height="520.4">
 
