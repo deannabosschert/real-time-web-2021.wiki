@@ -300,12 +300,11 @@ Je kunt beter lege items niet zomaar eruit jassen, maar opvullen (- Danny)
 
 # Hoe heb ik dit toegepast?
 _(en wat zou ik nog kunnen refactoren)_     
-Ik heb zo veel mogelijk m'n filterfuncties opgedeeld in modules; zo bleef ik met steeds kleinere functies over.     
-De data wordt per kolom middels promise chaining in 1 file gedaan om zo alles goed gescheiden te houden.     
-Daarnaast heb ik geen global variables gebruikt, en gebruik ik alleen een soort for-loop binnen eleventy.        
-   
-Momenteel geef ik wel twee variabelen mee; de input, en bijbehorende variabele/columnnaam. Dit kan ik tackelen door de columnnaam gewoon in de data te verwerken/de naam daaruit te halen. Heb ik alleen geen tijd meer voor gehad, en is niet extreem vuil als ik het laat zoals het is.
-
-Verder ben ik in _iedere_ functie eerst over de data aan het mappen; da's echt totaal niet functional en zou ik waarschijnlijk op kunnen lossen door in het begin van m'n promise chain te loopen en daarin door te gaan. Ook kan ik meer met arrowfunctions werken zodat ik niet continu `returnreturnreturn` gooi.
+Ik heb normaal gesproken zo veel mogelijk m'n filterfuncties opgedeeld in modules; zo blijf ik met steeds kleinere functies over.     
+De data wordt per kolom middels promise chaining dan in 1 file gedaan om zo alles goed gescheiden te houden.     
  
-Ik ben/was wel van plan om alles verder door te refactoren waarbij ik oa dat fix, en uitkom op de filterfuncties van maar 1 input, en da's aangegeven in de code.
+Nu heb ik wel alles in 1 file; met de real-time functionaliteiten leek het mij bevordelijk/begrijpelijker om het zij-aan zij server+clientside te kunnen bekijken.
+
+Verder ben ik in vrijwel _iedere_ functie eerst over de data aan het mappen; da's echt totaal niet functional en zou ik waarschijnlijk op kunnen lossen door in het begin van m'n promise chain te loopen en daarin door te gaan. Ook kan ik dan nog meer met arrowfunctions werken zodat ik niet continu `returnreturnreturn` gooi.
+ 
+Het lijkt mij tof om alles verder door te refactoren waarbij ik oa dat fix, en uitkom op de filterfuncties van maar 1 input, maar da's leuk voor een volgende keer ~nooit~.
