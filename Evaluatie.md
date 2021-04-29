@@ -38,6 +38,13 @@ Ik vind iets van de W.
 
 
 
+***
+
+
+## Stats
+![screenshot of my commit frequency](https://github.com/deannabosschert/real-time-web-2021/blob/trunk/assets/img/documentation/github/commit_frequency.png)
+
+![screenshot of my commit stats](https://github.com/deannabosschert/real-time-web-2021/blob/trunk/assets/img/documentation/github/commit_stats.png)
 
 
 
