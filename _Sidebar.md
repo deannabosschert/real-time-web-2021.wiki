@@ -5,6 +5,7 @@
 * [Workflow](https://github.com/deannabosschert/real-time-web-2021/wiki/Workflow)
 
 ## 🧹 Data cleaning
+* [Data fetching](https://github.com/deannabosschert/real-time-web-2021/wiki/Data-fetching)
 * [Data-cleaning](https://github.com/deannabosschert/real-time-web-2021/wiki/Data-cleaning)
 
 ### 💠 TL;DR patterns
