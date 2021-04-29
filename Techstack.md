@@ -21,3 +21,5 @@ Ik gebruik momenteel Heroku om de website mee te hosten.
 
 ## MongoDB
 Ik gebruik MongoDB Atlas als database.
+
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/github/database.png" alt="screenshot of mongodb database collection for this project" width=650>
