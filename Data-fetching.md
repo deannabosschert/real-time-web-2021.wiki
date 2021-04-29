@@ -53,7 +53,7 @@ Voor iedere 'winnende' foto check ik eerst of deze al in de database voorkomt; z
 Ik had graag gewoon 1x de connectie geopend, bovenstaande doorlopen en daarna 1x gesloten, maar dat handelde MongoDB niet zo lekker (heb het op veel verschillende manieren geprobeerd..) dus is dit voor nu een werkende oplossing.
 
 
-```
+```js
 async function addToScoreboard(data) {
   data.map(async (data) => {
     const client = await MongoClient.connect(url, options)
